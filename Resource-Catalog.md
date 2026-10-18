@@ -1,11 +1,12 @@
 # Resource Catalog
 
-This page organizes the repository's GitHub resource catalog. The catalog is an index of upstream projects; it does not import their code, notebooks, slides, or datasets.
+This page organizes the repository's GitHub resource catalog. The current README describes **1,169 distinct repository entries** from two source collections. The catalog links to upstream projects; it does not import their code, notebooks, slides, or datasets.
 
 ## Browse online
 
 - [Search and filter the live catalog](https://codesbyfebin.github.io/-AI-BOOTCAMP-2026/catalog.html)
 - [Read the full catalog](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CATALOG.md)
+- [Read the 1,000-repository generative AI ecosystem index](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/10-ecosystem.md)
 - [Download the JSON data](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/data/repos.json)
 - [Download the CSV data](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/data/repos.csv)
 - [Review the resource map and provenance](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/docs/RESOURCE_MAP.md)
@@ -24,11 +25,12 @@ This page organizes the repository's GitHub resource catalog. The catalog is an 
 | [07 — Cloud labs](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/07-cloud.md) | Cloud-provider and platform learning labs |
 | [08 — Domain projects](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/08-domain.md) | Applied projects across specialist domains |
 | [09 — Cohort notes](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/09-cohort.md) | Community cohorts, study notes, and archives |
+| [10 — Generative AI ecosystem](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/10-ecosystem.md) | Star-ranked GitHub topic results, including frameworks, tools, and libraries; learning-ready picks are flagged |
 
 ## Snapshot and limitations
 
-The supplied search snapshot was cataloged on **2026-10-18** and contains **170 repository links** across ten buckets. At that snapshot, the listed repositories had 27,294 combined stars and 11 were marked archived. These counts and statuses are historical and may have changed.
+The README snapshot is dated **2026-10-18**. It combines 170 AI-bootcamp repositories with 999 additional repositories from the top 1,000 public repositories under GitHub's generative-ai topic, for 1,169 distinct entries after de-duplication. The ecosystem list reports 207 learning-ready picks. The original 170-repository bootcamp set had 27,294 combined stars and 11 archived entries at the snapshot; those figures do not describe the full 1,169-repository collection.
 
-The project links to upstream repositories rather than copying their materials. Check the source repository for current maintenance, setup instructions, license terms, and security practices before using it. Inclusion is for discovery and does not imply endorsement or a quality guarantee.
+Repository stars, descriptions, update dates, and archive status are historical metadata and can change. Check each upstream repository for current maintenance, setup instructions, license terms, and security practices. Inclusion is for discovery and does not imply endorsement or a quality guarantee.
 
 See [[Curriculum]] for a suggested route through the topics, or return to [[Home]].
