@@ -1,12 +1,13 @@
 # Resource Catalog
 
-This page organizes the repository's GitHub resource catalog. The current README describes **1,169 distinct repository entries** from two source collections. The catalog links to upstream projects; it does not import their code, notebooks, slides, or datasets.
+The repository's current main branch publishes **170 bootcamp-related repository links** across ten resource lists. A supplied README describes an expanded 1,169-entry collection that adds a generative-AI ecosystem snapshot. This wiki includes a short guide to that snapshot while the referenced full index is not yet present on main. The catalog links to upstream projects; it does not import their code, notebooks, slides, or datasets.
 
 ## Browse online
 
 - [Search and filter the live catalog](https://codesbyfebin.github.io/-AI-BOOTCAMP-2026/catalog.html)
-- [Read the full catalog](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CATALOG.md)
-- [Read the 1,000-repository generative AI ecosystem index](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/10-ecosystem.md)
+- [Read the full catalog currently in the repository](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CATALOG.md)
+- [[Generative AI Ecosystem]] — curated starting points from the supplied snapshot
+- [Browse GitHub's live generative-ai topic](https://github.com/topics/generative-ai)
 - [Download the JSON data](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/data/repos.json)
 - [Download the CSV data](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/data/repos.csv)
 - [Review the resource map and provenance](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/docs/RESOURCE_MAP.md)
@@ -25,11 +26,13 @@ This page organizes the repository's GitHub resource catalog. The current README
 | [07 — Cloud labs](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/07-cloud.md) | Cloud-provider and platform learning labs |
 | [08 — Domain projects](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/08-domain.md) | Applied projects across specialist domains |
 | [09 — Cohort notes](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/09-cohort.md) | Community cohorts, study notes, and archives |
-| [10 — Generative AI ecosystem](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/10-ecosystem.md) | Star-ranked GitHub topic results, including frameworks, tools, and libraries; learning-ready picks are flagged |
+| [[Generative AI Ecosystem]] | Starter guide to the generative-AI ecosystem snapshot; the full static index is not yet in the repository's main branch |
 
 ## Snapshot and limitations
 
-The README snapshot is dated **2026-10-18**. It combines 170 AI-bootcamp repositories with 999 additional repositories from the top 1,000 public repositories under GitHub's generative-ai topic, for 1,169 distinct entries after de-duplication. The ecosystem list reports 207 learning-ready picks. The original 170-repository bootcamp set had 27,294 combined stars and 11 archived entries at the snapshot; those figures do not describe the full 1,169-repository collection.
+The current repository catalog snapshot is dated **2026-10-18** and includes 170 bootcamp-related repository links across ten buckets. At that snapshot, these entries had 27,294 combined stars and 11 were marked archived.
+
+The supplied README describes a larger collection of **1,169 distinct repositories**: 170 bootcamp entries plus 999 additional results from the top 1,000 public repositories under GitHub's generative-ai topic after de-duplication. It reports 207 learning-ready picks. The README references a full list at resources/10-ecosystem.md, but that file is not present on the repository's current main branch.
 
 Repository stars, descriptions, update dates, and archive status are historical metadata and can change. Check each upstream repository for current maintenance, setup instructions, license terms, and security practices. Inclusion is for discovery and does not imply endorsement or a quality guarantee.
 
