@@ -7,9 +7,10 @@ A practical learning path from AI foundations to production ML systems, LLM appl
 ## Start here
 
 - [[Curriculum]] — follow the four-part program overview and six learning tracks.
-- [[Resource Catalog]] — browse the 1,169-repository reference collection by topic.
+- [[Resource Catalog]] — browse the repository's published bootcamp resource lists.
 - [[Getting Started]] — prepare a local environment and handle API credentials safely.
 - [[Track Guides]] — open the six extracted track guides.
+- [[Generative AI Ecosystem]] — explore starting points from the supplied ecosystem snapshot.
 - [[Contributing]] — improve guides and suggest resources.
 
 ## Learning tracks
@@ -26,15 +27,14 @@ A practical learning path from AI foundations to production ML systems, LLM appl
 - [Live showcase and searchable catalog](https://codesbyfebin.github.io/-AI-BOOTCAMP-2026/)
 - [Repository source](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026)
 - [Curriculum study plan](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CURRICULUM.md)
-- [Full catalog in Markdown](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CATALOG.md)
-- [Generative AI ecosystem index](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/10-ecosystem.md)
+- [Full catalog currently in the repository](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CATALOG.md)
 - [Curriculum source files](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/tree/main/curriculum)
 
 ## How to use this catalog
 
-The catalog is a curated index of public upstream repositories. It links to original projects; it does not copy their source code, notebooks, slides, or datasets. Check each upstream repository's current status, setup instructions, and license before using or redistributing its materials. Repository inclusion is not an endorsement or a guarantee of quality or maintenance.
+The published repository catalog links to public upstream projects; it does not copy their source code, notebooks, slides, or datasets. Check each project's current status, setup instructions, and license before using or redistributing its materials. Inclusion is not an endorsement or guarantee of quality or maintenance.
 
-Repository metadata is a snapshot dated **2026-10-18** and can change over time. Treat the listed star counts, descriptions, and archive status as historical metadata; visit the source repository for current information.
+The repository's current lists are a snapshot dated **2026-10-18**. A supplied README describes a larger 1,169-repository collection, but its full ecosystem index is not yet present on the repository's main branch. See [[Resource Catalog]] for details and [[Generative AI Ecosystem]] for a short discovery guide.
 
 ## Suggested learning loop
 
