@@ -7,7 +7,7 @@ A practical learning path from AI foundations to production ML systems, LLM appl
 ## Start here
 
 - [[Curriculum]] — follow the four-part program overview and six learning tracks.
-- [[Resource Catalog]] — browse the 170-repository reference catalog by topic.
+- [[Resource Catalog]] — browse the 1,169-repository reference collection by topic.
 - [[Getting Started]] — prepare a local environment and handle API credentials safely.
 - [[Track Guides]] — open the six extracted track guides.
 - [[Contributing]] — improve guides and suggest resources.
@@ -27,6 +27,7 @@ A practical learning path from AI foundations to production ML systems, LLM appl
 - [Repository source](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026)
 - [Curriculum study plan](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CURRICULUM.md)
 - [Full catalog in Markdown](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/CATALOG.md)
+- [Generative AI ecosystem index](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/blob/main/resources/10-ecosystem.md)
 - [Curriculum source files](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/tree/main/curriculum)
 
 ## How to use this catalog
