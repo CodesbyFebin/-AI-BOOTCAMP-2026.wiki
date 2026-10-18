@@ -6,19 +6,19 @@ The bootcamp connects a four-part learning program to six practical delivery tra
 
 | Part | Focus | Related tracks |
 |---|---|---|
-| **1. AI foundations and opportunity** | Generative AI concepts, capabilities and limits, use-case selection, adoption strategy, and responsible AI | [[AI-ML-Foundations]] |
-| **2. LLM applications and agent engineering** | Python and JavaScript essentials, model APIs, local models, application architecture, tools, structured output, and evaluation | [[Production-ML-Systems]], [[LLM-Engineering]], [[Agents-and-Workflows]] |
-| **3. RAG, multimodal, and full-stack applications** | Document ingestion, chunking, retrieval, generation, databases, frontend/API integration, testing, and LLMOps | [[RAG-and-Context-Engineering]], [[Production-ML-Systems]] |
-| **4. AI-assisted building** | Coding assistants, context and prompt workflows, review, and small full-stack/SaaS prototypes | [[AI-Assisted-Building]] |
+| **1. AI foundations and opportunity** | Generative AI concepts, capabilities and limits, use-case selection, adoption strategy, and responsible AI | [AI / ML Foundations](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/wiki/AI%E2%80%90ML-Foundations) |
+| **2. LLM applications and agent engineering** | Python and JavaScript essentials, model APIs, local models, application architecture, tools, structured output, and evaluation | [[Production ML Systems]], [[LLM Engineering]], [[Agents and Workflows]] |
+| **3. RAG, multimodal, and full-stack applications** | Document ingestion, chunking, retrieval, generation, databases, frontend/API integration, testing, and LLMOps | [[RAG and Context Engineering]], [[Production ML Systems]] |
+| **4. AI-assisted building** | Coding assistants, context and prompt workflows, review, and small full-stack/SaaS prototypes | [[AI Assisted Building]] |
 
 ## Six learning tracks
 
-1. [[AI-ML-Foundations]] — Python, data handling, core mathematics, classical ML, and PyTorch.
-2. [[Production-ML-Systems]] — data validation, repeatable pipelines, experiment tracking, API serving, containers, and deployment.
-3. [[LLM-Engineering]] — model providers, local models, prompts, structured outputs, tools, evaluation, and architecture.
-4. [[RAG-and-Context-Engineering]] — document processing, chunking, embeddings, retrieval, and grounded answers.
-5. [[Agents-and-Workflows]] — controlled workflows, tool-using agents, state, evaluation, observability, and human review.
-6. [[AI-Assisted-Building]] — use coding assistants to plan, implement, test, and understand software.
+1. [AI / ML Foundations](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/wiki/AI%E2%80%90ML-Foundations) — Python, data handling, core mathematics, classical ML, and PyTorch.
+2. [[Production ML Systems]] — data validation, repeatable pipelines, experiment tracking, API serving, containers, and deployment.
+3. [[LLM Engineering]] — model providers, local models, prompts, structured outputs, tools, evaluation, and architecture.
+4. [[RAG and Context Engineering]] — document processing, chunking, embeddings, retrieval, and grounded answers.
+5. [[Agents and Workflows]] — controlled workflows, tool-using agents, state, evaluation, observability, and human review.
+6. [[AI Assisted Building]] — use coding assistants to plan, implement, test, and understand software.
 
 ## Suggested progression
 
