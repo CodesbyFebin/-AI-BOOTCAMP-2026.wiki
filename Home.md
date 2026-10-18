@@ -14,12 +14,12 @@ A practical learning path from AI foundations to production ML systems, LLM appl
 
 ## Learning tracks
 
-1. **AI / ML Foundations** — Python, data handling, mathematics, classical ML, and PyTorch.
-2. **Production ML Systems (MLOps)** — validation, reproducible training, tracking, APIs, containers, and deployment.
-3. **LLM Engineering** — model APIs and local models, prompts, structured outputs, evaluation, and app architecture.
-4. **RAG & Context Engineering** — document processing, chunking, embeddings, retrieval, and grounded answers.
-5. **Agents & Workflows** — stateful workflows, tool use, evaluation, observability, and human review.
-6. **AI-Assisted Building** — plan, build, test, and review software with coding assistants.
+1. [AI / ML Foundations](https://github.com/CodesbyFebin/-AI-BOOTCAMP-2026/wiki/AI%E2%80%90ML-Foundations) — Python, data handling, mathematics, classical ML, and PyTorch.
+2. [[Production ML Systems]] — validation, reproducible training, tracking, APIs, containers, and deployment.
+3. [[LLM Engineering]] — model APIs and local models, prompts, structured outputs, evaluation, and app architecture.
+4. [[RAG and Context Engineering]] — document processing, chunking, embeddings, retrieval, and grounded answers.
+5. [[Agents and Workflows]] — stateful workflows, tool use, evaluation, observability, and human review.
+6. [[AI Assisted Building]] — plan, build, test, and review software with coding assistants.
 
 ## Browse the project
 
