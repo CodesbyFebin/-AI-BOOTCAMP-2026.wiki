@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Curriculum]]
 - [[Resource Catalog]]
+- [[Generative AI Ecosystem]]
 - [[Getting Started]]
 - [[Track Guides]]
 
